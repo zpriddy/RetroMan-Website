@@ -80,7 +80,7 @@ a:hover { color: var(--yellow); }
 .nav__list { list-style: none; display: flex; gap: .4rem; margin: 0; padding: 0; }
 .nav__link { display: block; padding: .7rem .9rem; font-family: var(--font-pixel); font-size: 11px; color: var(--text); text-decoration: none; text-transform: uppercase; border: 2px solid transparent; }
 .nav__link:hover, .nav__link.is-active { color: var(--yellow); border-color: var(--maze); background: var(--bg-2); }
-.nav__link.is-active::before { content: "\25B8 "; color: var(--yellow); }
+.nav__link.is-active::before { content: "> "; color: var(--yellow); }
 .nav__toggle, .nav__burger { display: none; }
 @media (max-width: 760px) {
   .nav__burger { display: block; width: 44px; height: 44px; border: 3px solid var(--maze); cursor: pointer; position: relative; }

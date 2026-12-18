@@ -12,7 +12,7 @@
       <time class="card__date" datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%b %-d, %Y' | upcase }}</time>
       <h3 class="card__title">{{ p.title }}</h3>
       <p class="card__excerpt">{{ p.description | default: p.excerpt | strip_html | truncate: 140 }}</p>
-      <span class="card__more">PRESS START &rarr;</span>
+      <span class="card__more">PRESS START &gt;</span>
     </div>
   </a>
 </article>

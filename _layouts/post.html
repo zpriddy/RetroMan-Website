@@ -17,7 +17,7 @@ layout: default
   </div>
   {% include gallery.html items=page.gallery title="Photos" %}
   <nav class="post__nav" aria-label="More posts">
-    {% if page.previous %}<a class="btn btn--ghost" href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
-    {% if page.next %}<a class="btn btn--ghost" href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>{% endif %}
+    {% if page.previous %}<a class="btn btn--ghost" href="{{ page.previous.url | relative_url }}">&lt; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a class="btn btn--ghost" href="{{ page.next.url | relative_url }}">{{ page.next.title }} &gt;</a>{% endif %}
   </nav>
 </article>
