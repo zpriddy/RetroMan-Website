@@ -23,10 +23,10 @@ gallery:
     thumb: /assets/images/gallery/burning-man-2026/thumbs/17-ghost-and-the-man-pixel-art.jpg
     caption: Pixel art under the Man
     alt: A green pixel ghost car and RetroMan showing red, white and blue pixel art, with the Man lit up between them
-  - src: /assets/images/gallery/burning-man-2026/15-blue-ghost.jpg
-    thumb: /assets/images/gallery/burning-man-2026/thumbs/15-blue-ghost.jpg
-    caption: Blue ghost on the chase
-    alt: A bright blue pixel ghost car in the foreground with RetroMan glowing teal behind it
+  - src: /assets/images/gallery/burning-man-2026/26-red-dusk.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/26-red-dusk.jpg
+    caption: Red at dusk, panel up close
+    alt: Close view of RetroMan's round panel glowing red at dusk, with a lit structure on the horizon
   - src: /assets/images/gallery/burning-man-2026/13-ghost-cube-lineup.jpg
     thumb: /assets/images/gallery/burning-man-2026/thumbs/13-ghost-cube-lineup.jpg
     caption: Night lineup with the ghost and the cube
@@ -39,10 +39,10 @@ gallery:
     thumb: /assets/images/gallery/burning-man-2026/thumbs/05-rainbow-portal.jpg
     caption: Blue mode inside the rainbow portal
     alt: RetroMan glowing blue, parked inside a huge rainbow metal portal
-  - src: /assets/images/gallery/burning-man-2026/07-pixel-friends.jpg
-    thumb: /assets/images/gallery/burning-man-2026/thumbs/07-pixel-friends.jpg
-    caption: The cart and panel in daylight
-    alt: RetroMan in daylight between two blocky pixel-character sculptures
+  - src: /assets/images/gallery/burning-man-2026/27-blue-dusk.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/27-blue-dusk.jpg
+    caption: The cart, panel and bumper at dusk
+    alt: RetroMan's panel glowing blue at dusk with its cart and furry yellow bumper, bikes parked beside it
 ---
 
 ## The concept
