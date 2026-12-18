@@ -1,0 +1,18 @@
+{%- comment -%}
+  Usage (pick one source):
+    {% include video.html youtube="VIDEO_ID" caption="Optional caption" %}
+    {% include video.html src="/assets/videos/<slug>/clip.mp4" poster="/assets/images/posts/<slug>/frame.jpg" caption="..." %}
+{%- endcomment -%}
+<figure class="figure video">
+  {%- if include.youtube -%}
+  <div class="video__frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ include.youtube }}" title="{{ include.caption | default: 'Video' | escape }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+  </div>
+  {%- else -%}
+  <video controls playsinline preload="metadata"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %}>
+    <source src="{{ include.src | relative_url }}" type="video/mp4">
+    Your browser can't play this video. <a href="{{ include.src | relative_url }}">Download it</a>.
+  </video>
+  {%- endif -%}
+  {% if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>

@@ -30,7 +30,7 @@ _data/navigation.yml   main menu (order = display order)
 _data/gallery.yml      photo albums for /gallery/
 _data/image_imports.yml one-time list of old Squarespace images (see "Old images")
 _layouts/              default, page, post, home, blog, gallery
-_includes/             head, header (HUD + nav), footer, figure, gallery, post-card, led-marquee
+_includes/             head, header (HUD + nav), footer, figure, video, gallery, post-card, led-marquee
 _posts/                build-log posts: YYYY-MM-DD-slug.md
 _drafts/               unpublished posts (no date in filename)
 assets/css/main.css    the whole theme (plain CSS, no Sass build)
@@ -71,6 +71,12 @@ scripts/               new_post.py, new_page.py, add_gallery_photos.py, import_i
    ```liquid
    {% include figure.html src="/assets/images/posts/<slug>/photo.jpg" alt="What it shows" caption="Optional caption" %}
    ```
+   For a video (YouTube ID, or a short .mp4 in `assets/videos/<slug>/`):
+   ```liquid
+   {% include video.html youtube="VIDEO_ID" caption="Optional caption" %}
+   {% include video.html src="/assets/videos/<slug>/clip.mp4" poster="/assets/images/posts/<slug>/frame.jpg" caption="Optional caption" %}
+   ```
+   Keep repo videos short and under ~25 MB (GitHub refuses files over 100 MB); put longer ones on YouTube.
 4. Put images in `assets/images/posts/<slug>/` (optimize first, see Images).
 5. The URL will be `/blog/<slug>/`. Level numbers ("LVL 07") are assigned automatically by date.
 6. Unfinished? Put the file in `_drafts/` without the date prefix; preview with `--drafts`.
