@@ -1,0 +1,59 @@
+# RetroMan — site configuration
+# Changes here need a restart of `bundle exec jekyll serve` to show up.
+title: RetroMan
+tagline: An 8-bit art car for the playa
+description: >-
+  RetroMan is a Burning Man art car project inspired by PacMan and by
+  GhostFrequencies: two 10 ft LED panels, 7,500+ pixels a side, built by hand.
+author:
+  name: Zachary Priddy
+lang: en_US
+
+# The final home of the site. Build-time base path for GitHub Pages previews
+# (e.g. /retroman.build) is injected by the deploy workflow with --baseurl.
+url: "https://www.retroman.build"
+baseurl: ""
+
+# Social + contact
+socials:
+  instagram: retroman.build
+  facebook: RetroManProject
+contact:
+  # Optional. Set to a Formspree (or similar) endpoint to turn on the contact form.
+  form_action: ""
+  # Optional. Shown on the contact page if set.
+  email: ""
+
+# Posts live at /blog/<slug>/ so the old Squarespace URLs keep working.
+permalink: /blog/:title/
+timezone: America/Los_Angeles
+
+defaults:
+  - scope: { path: "", type: posts }
+    values:
+      layout: post
+      author: Zachary Priddy
+  - scope: { path: "" }
+    values:
+      layout: page
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+feed:
+  path: /blog/feed.xml
+
+exclude:
+  - README.md
+  - AGENTS.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts/
+  - vendor/
+  - .claude/
+  - .github/
+  - node_modules/

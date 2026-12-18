@@ -1,0 +1,9 @@
+# Main menu, in order. `url` is site-relative (no domain, no baseurl).
+- title: Build Log
+  url: /blog/
+- title: Gallery
+  url: /gallery/
+- title: About
+  url: /about/
+- title: Contact
+  url: /contact/

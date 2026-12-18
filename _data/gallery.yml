@@ -1,0 +1,46 @@
+# Photo albums shown on /gallery/. Newest album first.
+# Each photo: file (in assets/images/gallery/<album id>/, with a matching
+# thumbs/<file>), alt (what's in the picture, for screen readers),
+# caption (short, shown on hover and in the viewer).
+# Add photos with: python3 scripts/add_gallery_photos.py <album-id> photo1.jpg ...
+- id: burning-man-2026
+  title: Burning Man 2026
+  description: RetroMan out on the playa at Burning Man 2026, day and night.
+  cover: 01-night-ghost.jpg
+  photos:
+    - file: 01-night-ghost.jpg
+      alt: RetroMan's round LED panel glowing yellow at night beside a glowing cyan pixel ghost sculpture
+      caption: Night run with a pixel ghost
+    - file: 02-golden-hour-sculptures.jpg
+      alt: RetroMan glowing green at sunset between two giant figure sculptures
+      caption: Golden hour between the giants
+    - file: 03-sunset-signal.jpg
+      alt: RetroMan glowing yellow on the open playa at sunset next to a traffic light sculpture
+      caption: Sunset on the deep playa
+    - file: 04-dusk-neon.jpg
+      alt: RetroMan glowing yellow at dusk next to a neon sculpture under storm clouds
+      caption: Dusk, storm clouds, neon
+    - file: 05-rainbow-portal.jpg
+      alt: RetroMan glowing blue, parked inside a huge rainbow metal portal
+      caption: Blue mode in the rainbow portal
+    - file: 06-steel-heart.jpg
+      alt: RetroMan framed by a large steel heart sculpture in a dusty haze
+      caption: Framed by a steel heart
+    - file: 07-pixel-friends.jpg
+      alt: RetroMan in daylight between two blocky pixel-character sculptures
+      caption: Daytime with some pixel friends
+    - file: 08-night-cube.jpg
+      alt: RetroMan showing pixel art at night near a glowing ghost and a purple LED cube
+      caption: Night shift by the LED cube
+    - file: 09-pixel-alien.jpg
+      alt: RetroMan glowing purple with a pixel alien on its panel, beside a neon arrow
+      caption: Pixel alien mode
+    - file: 10-dust-gateway.jpg
+      alt: RetroMan parked under an ornate steel gateway on a dusty afternoon
+      caption: Dust day at the gateway
+    - file: 11-panel-portrait.jpg
+      alt: Two people in colorful furry coats kissing in front of RetroMan's glowing panel
+      caption: A moment by the panel
+    - file: 12-portal-portrait.jpg
+      alt: Two people embracing inside the rainbow portal with RetroMan behind them
+      caption: Under the rainbow portal

@@ -1,0 +1,18 @@
+{% assign p = include.post %}
+{% assign level = 0 %}
+{% assign chrono = site.posts | reverse %}
+{% for q in chrono %}{% if q.url == p.url %}{% assign level = forloop.index %}{% endif %}{% endfor %}
+<article class="card">
+  <a class="card__link" href="{{ p.url | relative_url }}">
+    <div class="card__media{% unless p.image %} card__media--empty{% endunless %}">
+      {% if p.image %}<img src="{{ p.image | relative_url }}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('card__media--empty')">{% endif %}
+      <span class="card__level">LVL {% if level < 10 %}0{% endif %}{{ level }}</span>
+    </div>
+    <div class="card__body">
+      <time class="card__date" datetime="{{ p.date | date_to_xmlschema }}">{{ p.date | date: '%b %-d, %Y' | upcase }}</time>
+      <h3 class="card__title">{{ p.title }}</h3>
+      <p class="card__excerpt">{{ p.description | default: p.excerpt | strip_html | truncate: 140 }}</p>
+      <span class="card__more">PRESS START &rarr;</span>
+    </div>
+  </a>
+</article>

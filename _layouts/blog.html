@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<section class="wrap page">
+  <header class="page__header">
+    <p class="kicker">SELECT LEVEL</p>
+    <h1 class="page__title">{{ page.title }}</h1>
+    {% if page.description %}<p class="page__lede">{{ page.description }}</p>{% endif %}
+  </header>
+  {{ content }}
+  <div class="cards">
+    {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+  </div>
+  <h2 class="section__title section__title--table">High score table</h2>
+  <table class="scores">
+    <thead><tr><th>LVL</th><th>Date</th><th>Post</th></tr></thead>
+    <tbody>
+      {% assign chrono = site.posts | reverse %}
+      {% for post in site.posts %}
+      {% for q in chrono %}{% if q.url == post.url %}{% assign level = forloop.index %}{% endif %}{% endfor %}
+      <tr><td>{% if level < 10 %}0{% endif %}{{ level }}</td><td>{{ post.date | date: '%Y-%m-%d' }}</td><td><a href="{{ post.url | relative_url }}">{{ post.title }}</a></td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>

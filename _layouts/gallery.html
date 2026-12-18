@@ -1,0 +1,37 @@
+---
+layout: default
+---
+<section class="wrap page">
+  <header class="page__header">
+    <p class="kicker">BONUS STAGE</p>
+    <h1 class="page__title">{{ page.title }}</h1>
+    {% if page.description %}<p class="page__lede">{{ page.description }}</p>{% endif %}
+  </header>
+  <div class="prose">{{ content }}</div>
+  {% for album in site.data.gallery %}
+  <section class="album" id="{{ album.id }}">
+    <div class="section__head">
+      <h2 class="section__title">{{ album.title }}</h2>
+      <span class="album__count">{{ album.photos.size }} PHOTOS</span>
+    </div>
+    {% if album.description %}<p class="album__desc">{{ album.description }}</p>{% endif %}
+    <div class="masonry">
+      {% for ph in album.photos %}
+      {% assign base = '/assets/images/gallery/' | append: album.id | append: '/' %}
+      <figure class="masonry__item">
+        <a href="{{ base | append: ph.file | relative_url }}" data-lightbox="{{ album.id }}" data-caption="{{ ph.caption | escape }}">
+          <img src="{{ base | append: 'thumbs/' | append: ph.file | relative_url }}" alt="{{ ph.alt | escape }}" loading="lazy" decoding="async">
+        </a>
+        {% if ph.caption %}<figcaption>{{ ph.caption }}</figcaption>{% endif %}
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</section>
+<div class="lightbox" hidden>
+  <button class="lightbox__close btn btn--small" type="button" aria-label="Close">X</button>
+  <button class="lightbox__prev btn btn--small" type="button" aria-label="Previous photo">&#9664;</button>
+  <figure class="lightbox__figure"><img alt=""><figcaption></figcaption></figure>
+  <button class="lightbox__next btn btn--small" type="button" aria-label="Next photo">&#9654;</button>
+</div>

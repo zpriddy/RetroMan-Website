@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="page wrap">
+  <header class="page__header">
+    {% if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
+    <h1 class="page__title">{{ page.title }}</h1>
+    {% if page.description %}<p class="page__lede">{{ page.description }}</p>{% endif %}
+  </header>
+  {% if page.image %}{% include figure.html src=page.image alt=page.image_alt wide=true %}{% endif %}
+  <div class="prose">
+    {{ content }}
+  </div>
+  {% include gallery.html items=page.gallery title=page.gallery_title %}
+</article>

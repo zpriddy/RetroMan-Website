@@ -1,0 +1,57 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="hero__bg" style="background-image:url('{{ page.hero_image | relative_url }}')" aria-hidden="true"></div>
+  <div class="wrap hero__inner">
+    <p class="kicker blink-slow">PLAYER ONE READY</p>
+    <h1 class="hero__title">{{ page.hero_title | default: site.title }}</h1>
+    <p class="hero__lede">{{ page.hero_lede | default: site.description }}</p>
+    <div class="hero__actions">
+      <a class="btn" href="{{ '/about/' | relative_url }}">Start &#9656;</a>
+      <a class="btn btn--alt" href="{{ '/gallery/' | relative_url }}">See it lit</a>
+    </div>
+  </div>
+</section>
+
+{% include led-marquee.html %}
+
+{% if page.stats %}
+<section class="stats wrap" aria-label="By the numbers">
+  {% for s in page.stats %}
+  <div class="stat">
+    <span class="stat__value">{{ s.value }}</span>
+    <span class="stat__label">{{ s.label }}</span>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+<div class="wrap prose prose--home">
+  {{ content }}
+</div>
+
+<section class="wrap section">
+  <div class="section__head">
+    <h2 class="section__title">Build Log</h2>
+    <a class="btn btn--small" href="{{ '/blog/' | relative_url }}">All levels</a>
+  </div>
+  <div class="cards">
+    {% for post in site.posts limit: 3 %}{% include post-card.html post=post %}{% endfor %}
+  </div>
+</section>
+
+{% assign album = site.data.gallery | first %}
+{% if album %}
+<section class="wrap section">
+  <div class="section__head">
+    <h2 class="section__title">{{ album.title }}</h2>
+    <a class="btn btn--small" href="{{ '/gallery/' | relative_url }}">Gallery</a>
+  </div>
+  <div class="strip">
+    {% for ph in album.photos limit: 6 %}
+    <a class="strip__item" href="{{ '/gallery/' | relative_url }}#{{ album.id }}"><img src="{{ '/assets/images/gallery/' | append: album.id | append: '/thumbs/' | append: ph.file | relative_url }}" alt="{{ ph.alt | escape }}" loading="lazy" decoding="async"></a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

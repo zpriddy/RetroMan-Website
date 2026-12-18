@@ -1,0 +1,12 @@
+<footer class="site-footer">
+  <div class="pellets" aria-hidden="true"></div>
+  <div class="wrap site-footer__inner">
+    <p class="site-footer__cta">INSERT COIN TO CONTINUE</p>
+    <ul class="socials">
+      {% if site.socials.instagram %}<li><a href="https://instagram.com/{{ site.socials.instagram }}" rel="me noopener">Instagram</a></li>{% endif %}
+      {% if site.socials.facebook %}<li><a href="https://www.facebook.com/{{ site.socials.facebook }}" rel="me noopener">Facebook</a></li>{% endif %}
+      <li><a href="{{ '/blog/feed.xml' | relative_url }}">RSS</a></li>
+    </ul>
+    <p class="site-footer__small">&copy; {{ 'now' | date: '%Y' }} {{ site.title }} &middot; Built for the playa, hosted on GitHub Pages.</p>
+  </div>
+</footer>

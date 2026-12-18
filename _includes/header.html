@@ -1,0 +1,25 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="hud" aria-hidden="true">
+  <span class="hud__item"><span class="hud__label blink">1UP</span> {{ site.posts.size | prepend: '00' | slice: -2, 2 }} LEVELS</span>
+  <span class="hud__item hud__item--center"><span class="hud__label">HI-SCORE</span> 15000 PIXELS</span>
+  <span class="hud__item hud__item--right"><span class="hud__label">CREDIT</span> 01</span>
+</div>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} home">
+      <span class="logo__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="logo__word">RETRO<span>MAN</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <input type="checkbox" id="nav-toggle" class="nav__toggle">
+      <label for="nav-toggle" class="nav__burger" aria-label="Menu"><span></span></label>
+      <ul class="nav__list">
+        {% for item in site.data.navigation %}
+          {% assign active = false %}
+          {% if page.url == item.url or page.url contains item.url and item.url != '/' %}{% assign active = true %}{% endif %}
+          <li><a class="nav__link{% if active %} is-active{% endif %}" href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>
