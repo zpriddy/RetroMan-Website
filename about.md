@@ -3,14 +3,30 @@ title: About RetroMan
 kicker: CHARACTER SELECT
 description: The concept, the hardware, and the art car out on the playa.
 permalink: /about/
-image: /assets/images/gallery/burning-man-2026/02-golden-hour-sculptures.jpg
-image_alt: RetroMan glowing green at sunset between two giant figure sculptures
+image: /assets/images/gallery/burning-man-2026/14-ghost-and-the-man.jpg
+image_alt: An orange pixel ghost car facing RetroMan at night, with the lit-up Man in the distance between them
 gallery_title: RetroMan on the playa
 gallery:
-  - src: /assets/images/gallery/burning-man-2026/03-sunset-signal.jpg
-    thumb: /assets/images/gallery/burning-man-2026/thumbs/03-sunset-signal.jpg
-    caption: On the open playa at sunset
-    alt: RetroMan glowing yellow on the open playa at sunset next to a traffic light sculpture
+  - src: /assets/images/gallery/burning-man-2026/16-sunset-cruise.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/16-sunset-cruise.jpg
+    caption: Sunset cruise across the playa
+    alt: RetroMan glowing yellow-green as it drives across the playa at sunset
+  - src: /assets/images/gallery/burning-man-2026/17-ghost-and-the-man-pixel-art.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/17-ghost-and-the-man-pixel-art.jpg
+    caption: Pixel art under the Man
+    alt: A green pixel ghost car and RetroMan showing red, white and blue pixel art, with the Man lit up between them
+  - src: /assets/images/gallery/burning-man-2026/15-blue-ghost.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/15-blue-ghost.jpg
+    caption: Blue ghost on the chase
+    alt: A bright blue pixel ghost car in the foreground with RetroMan glowing teal behind it
+  - src: /assets/images/gallery/burning-man-2026/13-ghost-cube-lineup.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/13-ghost-cube-lineup.jpg
+    caption: Night lineup with the ghost and the cube
+    alt: A glowing green pixel ghost car, a rainbow LED cube and RetroMan lined up on the playa at night
+  - src: /assets/images/gallery/burning-man-2026/02-golden-hour-sculptures.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/02-golden-hour-sculptures.jpg
+    caption: Golden hour between the giants
+    alt: RetroMan glowing green at sunset between two giant figure sculptures
   - src: /assets/images/gallery/burning-man-2026/05-rainbow-portal.jpg
     thumb: /assets/images/gallery/burning-man-2026/thumbs/05-rainbow-portal.jpg
     caption: Blue mode inside the rainbow portal
@@ -19,18 +35,14 @@ gallery:
     thumb: /assets/images/gallery/burning-man-2026/thumbs/09-pixel-alien.jpg
     caption: Visual mode with a pixel alien
     alt: RetroMan glowing purple with a pixel alien on its panel, beside a neon arrow
-  - src: /assets/images/gallery/burning-man-2026/08-night-cube.jpg
-    thumb: /assets/images/gallery/burning-man-2026/thumbs/08-night-cube.jpg
-    caption: Pixel art at night
-    alt: RetroMan showing pixel art at night near a glowing ghost and a purple LED cube
   - src: /assets/images/gallery/burning-man-2026/07-pixel-friends.jpg
     thumb: /assets/images/gallery/burning-man-2026/thumbs/07-pixel-friends.jpg
     caption: The cart and panel in daylight
     alt: RetroMan in daylight between two blocky pixel-character sculptures
-  - src: /assets/images/gallery/burning-man-2026/10-dust-gateway.jpg
-    thumb: /assets/images/gallery/burning-man-2026/thumbs/10-dust-gateway.jpg
-    caption: Parked on a dusty afternoon
-    alt: RetroMan parked under an ornate steel gateway on a dusty afternoon
+  - src: /assets/images/gallery/burning-man-2026/03-sunset-signal.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/03-sunset-signal.jpg
+    caption: On the open playa at sunset
+    alt: RetroMan glowing yellow on the open playa at sunset next to a traffic light sculpture
 ---
 
 ## The concept
