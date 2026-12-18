@@ -7,6 +7,14 @@ image: /assets/images/gallery/burning-man-2026/14-ghost-and-the-man.jpg
 image_alt: An orange pixel ghost car facing RetroMan at night, with the lit-up Man in the distance between them
 gallery_title: RetroMan on the playa
 gallery:
+  - src: /assets/images/gallery/burning-man-2026/22-wings.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/22-wings.jpg
+    caption: Between the wings
+    alt: RetroMan's glowing panel seen between a pair of large steel wing sculptures under a blue sky
+  - src: /assets/images/gallery/burning-man-2026/20-crowned-head.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/20-crowned-head.jpg
+    caption: The cart and panel on a dusty day
+    alt: RetroMan glowing yellow on a dusty day beside a giant teal sculpted head wearing a stained-glass crown
   - src: /assets/images/gallery/burning-man-2026/16-sunset-cruise.jpg
     thumb: /assets/images/gallery/burning-man-2026/thumbs/16-sunset-cruise.jpg
     caption: Sunset cruise across the playa
@@ -31,18 +39,10 @@ gallery:
     thumb: /assets/images/gallery/burning-man-2026/thumbs/05-rainbow-portal.jpg
     caption: Blue mode inside the rainbow portal
     alt: RetroMan glowing blue, parked inside a huge rainbow metal portal
-  - src: /assets/images/gallery/burning-man-2026/09-pixel-alien.jpg
-    thumb: /assets/images/gallery/burning-man-2026/thumbs/09-pixel-alien.jpg
-    caption: Visual mode with a pixel alien
-    alt: RetroMan glowing purple with a pixel alien on its panel, beside a neon arrow
   - src: /assets/images/gallery/burning-man-2026/07-pixel-friends.jpg
     thumb: /assets/images/gallery/burning-man-2026/thumbs/07-pixel-friends.jpg
     caption: The cart and panel in daylight
     alt: RetroMan in daylight between two blocky pixel-character sculptures
-  - src: /assets/images/gallery/burning-man-2026/03-sunset-signal.jpg
-    thumb: /assets/images/gallery/burning-man-2026/thumbs/03-sunset-signal.jpg
-    caption: On the open playa at sunset
-    alt: RetroMan glowing yellow on the open playa at sunset next to a traffic light sculpture
 ---
 
 ## The concept
