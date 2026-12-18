@@ -35,7 +35,7 @@ _posts/                build-log posts: YYYY-MM-DD-slug.md
 _drafts/               unpublished posts (no date in filename)
 assets/css/main.css    the whole theme (plain CSS, no Sass build)
 assets/js/site.js      LED marquee, lightbox, 404 countdown
-assets/images/site/    logo, renderings, site-wide art
+assets/images/site/    logo and site-wide art
 assets/images/posts/<slug>/       images for one post
 assets/images/gallery/<album>/    gallery photos (+ thumbs/)
 index.md about.md contact.md gallery.md blog/index.html 404.html
@@ -63,6 +63,7 @@ scripts/               new_post.py, new_page.py, add_gallery_photos.py, import_i
    gallery:                                                        # optional photo grid
      - src: /assets/images/posts/wiring-the-second-panel/bench.jpg
        caption: "Bench test"
+       # thumb: /path/to/small.jpg   # optional smaller grid image; src opens full size
    ---
    ```
 3. Write the body in Markdown. Use `##` for section headings (the post title is the only `#`).

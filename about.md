@@ -1,22 +1,36 @@
 ---
 title: About RetroMan
 kicker: CHARACTER SELECT
-description: The concept, the hardware, and the renderings behind the build.
+description: The concept, the hardware, and the art car out on the playa.
 permalink: /about/
-image: /assets/images/site/render-day-1.jpg
-image_alt: Rendering of RetroMan in daylight
-gallery_title: The renderings
+image: /assets/images/gallery/burning-man-2026/02-golden-hour-sculptures.jpg
+image_alt: RetroMan glowing green at sunset between two giant figure sculptures
+gallery_title: RetroMan on the playa
 gallery:
-  - src: /assets/images/site/render-day-2.jpg
-    caption: Day rendering
-  - src: /assets/images/site/render-day-1.jpg
-    caption: Day rendering, side view
-  - src: /assets/images/site/render-cart.png
-    caption: The cart and frame
-  - src: /assets/images/site/render-night-game.png
-    caption: Night, arcade mode
-  - src: /assets/images/site/render-night.png
-    caption: Night rendering
+  - src: /assets/images/gallery/burning-man-2026/03-sunset-signal.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/03-sunset-signal.jpg
+    caption: On the open playa at sunset
+    alt: RetroMan glowing yellow on the open playa at sunset next to a traffic light sculpture
+  - src: /assets/images/gallery/burning-man-2026/05-rainbow-portal.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/05-rainbow-portal.jpg
+    caption: Blue mode inside the rainbow portal
+    alt: RetroMan glowing blue, parked inside a huge rainbow metal portal
+  - src: /assets/images/gallery/burning-man-2026/09-pixel-alien.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/09-pixel-alien.jpg
+    caption: Visual mode with a pixel alien
+    alt: RetroMan glowing purple with a pixel alien on its panel, beside a neon arrow
+  - src: /assets/images/gallery/burning-man-2026/08-night-cube.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/08-night-cube.jpg
+    caption: Pixel art at night
+    alt: RetroMan showing pixel art at night near a glowing ghost and a purple LED cube
+  - src: /assets/images/gallery/burning-man-2026/07-pixel-friends.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/07-pixel-friends.jpg
+    caption: The cart and panel in daylight
+    alt: RetroMan in daylight between two blocky pixel-character sculptures
+  - src: /assets/images/gallery/burning-man-2026/10-dust-gateway.jpg
+    thumb: /assets/images/gallery/burning-man-2026/thumbs/10-dust-gateway.jpg
+    caption: Parked on a dusty afternoon
+    alt: RetroMan parked under an ornate steel gateway on a dusty afternoon
 ---
 
 ## The concept
